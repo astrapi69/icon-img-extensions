@@ -14,6 +14,8 @@ CHANGED:
   the checksums to md5 and sha1, and the Makefile targets `central-upload`, `central-list`,
   `central-upload-repository`, `central-drop`, `publish` and `release` are gone; `make tag-release`
   refuses a SNAPSHOT version and asks for `CONFIRM=yes` (#17)
+- `.sdkmanrc` names a JDK 21, the version the library is compiled with, and the workflows read it. It
+  named a JDK 17 before, so a build in that shell needed a second JDK
 
 Version 4.2-SNAPSHOT
 -------------
