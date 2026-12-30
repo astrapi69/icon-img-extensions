@@ -1,7 +1,7 @@
 buildscript {
     repositories {
         maven {
-            setUrl(projectRepositoriesMavenUrl)
+            url = projectRepositoriesMavenUrl
         }
     }
 }
