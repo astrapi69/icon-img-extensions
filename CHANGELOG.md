@@ -11,6 +11,8 @@ CHANGED:
 - update of gradle plugins: spotless to version 8.12.0, version-catalog-update to 1.1.3, lombok to 9.8.3, and versions
   to 0.67.0 under its new id 'io.github.ben-manes.versions'
 - update of dependency lombok to new version 1.18.48, which is needed at compile time only
+- update of dependency jobj-core to new major version 10.0
+- update of test dependencies junit-jupiter to version 6.1.3, file-worker to 21.1 and silly-collection to 30.0
 - releases go to Maven Central through the Central Portal, as in the rest of the family: the
   `com.gradleup.nmcp` plugin uploads, the maintainer releases each deployment in the Portal, and a
   `RELEASE-*` tag runs `publish.yml`, which signs with the signing subkey that the secret
