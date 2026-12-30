@@ -23,6 +23,7 @@ CHANGED:
   refuses a SNAPSHOT version and asks for `CONFIRM=yes` (#17)
 - `.sdkmanrc` names a JDK 21, the version the library is compiled with, and the workflows read it. It
   named a JDK 17 before, so a build in that shell needed a second JDK
+- the javadoc jar holds no web fonts any more, which made it about 4 MB larger; the pages use the fonts of the system
 
 Version 4.2-SNAPSHOT
 -------------
