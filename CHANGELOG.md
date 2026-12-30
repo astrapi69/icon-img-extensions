@@ -1,11 +1,16 @@
 ## Change log
 ----------------------
 
-Version 4.3-SNAPSHOT
+Version 5-SNAPSHOT
 -------------
 
 CHANGED:
 
+- this version needs Java 25, which makes it a new major version; 4.2 is the last one for Java 21
+- update of gradle to new version 9.9.4
+- update of gradle plugins: spotless to version 8.12.0, version-catalog-update to 1.1.3, lombok to 9.8.3, and versions
+  to 0.67.0 under its new id 'io.github.ben-manes.versions'
+- update of dependency lombok to new version 1.18.48, which is needed at compile time only
 - releases go to Maven Central through the Central Portal, as in the rest of the family: the
   `com.gradleup.nmcp` plugin uploads, the maintainer releases each deployment in the Portal, and a
   `RELEASE-*` tag runs `publish.yml`, which signs with the signing subkey that the secret
